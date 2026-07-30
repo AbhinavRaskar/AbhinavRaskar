@@ -11,7 +11,6 @@ Passionate about building scalable web applications, solving real-world problems
 
 * 🎓 Final Year BE Computer Engineering Student
 * 💻 Full Stack Developer specializing in MERN Stack
-* 🤖 Currently working on AI-based Fitness & Nutrition Recommendation System
 * 🧾 Building AI Invoice Generator SaaS applications
 * 🌱 Learning Advanced React, Node.js, MongoDB, and System Design
 * 🎯 Goal: Become a Software Engineer and contribute to impactful products
@@ -37,12 +36,6 @@ Also familiar with <b>Data Structures & Algorithms, OOP, DBMS, Operating Systems
 ---
 
 ## 🚀 Projects
-
-### 🤖 AI Fitness & Nutrition Recommendation System
-
-* Personalized workout recommendations
-* AI-powered fitness analysis
-* Diet planning and progress tracking
 
 ### 🧾 AI Invoice Generator SaaS
 
